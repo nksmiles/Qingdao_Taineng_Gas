@@ -184,20 +184,17 @@ cp -r custom_components/qingdao_taineng_gas /config/custom_components/
 
 添加成功后，后续版本更新 HACS 会自动提示。
 
-### 方式三：HACS 内置市场（HA 2026.11+，推荐）
+### 方式三：HA 内置市场（HA 2026.11+，推荐）
 
 Home Assistant Core **2026.11** 起，HACS 已升级为**内置的官方市场（Marketplace）**，
 不再需要单独安装 HACS 自定义组件，自定义集成可直接在市场里搜索安装：
 
 1. 确认 Home Assistant Core **≥ 2026.11**
-2. 进入 **设置 → 设备与服务**，在右上角菜单中打开**市场（Marketplace / HACS）**
-3. 搜索「青岛泰能燃气」或 `Qingdao_Taineng_Gas`
-4. 点击进入 → **下载**，按提示**重启 Home Assistant**
-5. **设置 → 设备与服务 → 添加集成** → 搜索「泰能燃气」完成配置
-
-首次使用内置市场安装第三方仓库时，若搜索不到本集成，请先在市场里把本仓库
-`https://github.com/nksmiles/Qingdao_Taineng_Gas` 添加为**自定义存储库**（类别：集成），
-之后即可在市场中直接搜索、更新。
+2. 进入 **设置 → 市场（Marketplace）**
+3. 右上角点击 **从链接添加**，在打开的对话框中输入GitHub仓库地址：`https://github.com/nksmiles/Qingdao_Taineng_Gas`，点击**添加**。
+4. 在顶部搜索框输入 **青岛泰能燃气**。
+5. 在搜索结果中点击**青岛泰能燃气**进入 → **安装**，按提示**重启 Home Assistant**
+6. **设置 → 设备与服务 → 添加集成** → 搜索「泰能燃气」完成配置
 
 ---
 
